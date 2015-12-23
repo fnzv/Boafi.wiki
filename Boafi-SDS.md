@@ -1,6 +1,7 @@
 # What is Boafi SDS?
 Boafi Smart-Detection-System is the Firewall module that will allow the user to create iptables rules without having to type a single iptables command.
 The SDS module has different options to secure the network and deny\permit traffic with many options
+(This module is being developed as a stand-alone Firewall on another [repository](https://github.com/fnzv/Smart-Detection-System) as might be another cool project
 
 # How Boafi SDS works?
 These options below are the current args accepted by the script which will interact with the webGUI or SSH\Telnet connections
