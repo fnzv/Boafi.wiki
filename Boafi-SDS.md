@@ -6,7 +6,7 @@ The SDS module has different options to secure the network and deny\permit traff
 These options below are the current args accepted by the script which will interact with the webGUI or SSH\Telnet connections
 
 `          -loadpcap [filename] : Create rules based on ip addresses found on .pcap file source/destination`<br><br>
-                           Can be used by the administrator to record peek time traffic and use it as a sample then deny all other traffic because it may be suspicious or unwanted... The pcap files could be recorded with  Wireshark\Tshark\tcpdump or even manually generated pcap<br>
+                           Can be used by the administrator to record peek time traffic and use it as a sample then deny all other traffic because it may be suspicious or unwanted... The pcap files could be recorded with  Wireshark\Tshark\tcpdump or even manually generated pcap<br><br>
           `-blacklist [filename] : Create blacklist from given list`<br><br>
 Blacklist is the most common way to block any unwanted IP,keyword,site,application from your network .. an example of filter list can be found [here](https://github.com/fnzv/Boafi/blob/master/Configurations/sds/list)<br>
           `-whitelist [filename] : Create whitelist from given list`<br><br>
