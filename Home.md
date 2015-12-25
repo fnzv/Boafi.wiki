@@ -1,7 +1,12 @@
-Welcome to the Boafi wiki!
+# Welcome to the Boafi wiki!
 
+
+***
 
 All the documentation will be posted on these pages 
+
+
+***
 
 * [Introduction to Boafi](https://github.com/fnzv/Boafi/wiki/Introduction-to-Boafi)
 
